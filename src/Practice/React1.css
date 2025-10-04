@@ -1,0 +1,27 @@
+label{
+    color: blue;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    
+}
+
+h1{
+    color: blueviolet;
+    text-shadow: 5px 2px 4px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    text-align: center;
+}
+
+input{
+    color: darkviolet;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    
+}
+
+button{
+    font-family: 'Courier New', Courier, monospace;
+   font-weight: bold;
+   color: brown;
+}
